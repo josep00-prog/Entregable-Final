@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Plan de estudios | Ingeniería de Sistemas</title>
+  <meta name="description" content="Cursos por ciclo, perfil del egresado y campo laboral de Ingeniería de Sistemas.">
+  <link rel="icon" type="image/svg+xml" href="../imagenes/favicon.svg">
+  <noscript><style>.navbar-collapse.collapse{display:block}.navbar-toggler,.btn-subir,.barra-acc{display:none}</style></noscript>
+  <link rel="stylesheet" href="../vendor/bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="../css/estilos.css">
+</head>
+<body>
+  <!-- Enlace de salto -->
+  <a class="salto" href="#contenido">Saltar al contenido principal</a>
+
+  <!-- Barra de progreso -->
+  <div class="progreso" aria-hidden="true"><div class="progreso-barra" id="progreso-barra"></div></div>
+
+  <header>
+    <!-- Barra de accesibilidad -->
+    <div class="barra-acc">
+      <div class="container d-flex flex-wrap align-items-center justify-content-end gap-2 py-1">
+        <span class="barra-acc-titulo" id="acc-titulo">Accesibilidad:</span>
+        <div class="btn-group btn-group-sm" role="group" aria-labelledby="acc-titulo">
+          <button type="button" class="btn btn-outline-light" id="txt-menos" aria-label="Disminuir tamaño del texto">A-</button>
+          <button type="button" class="btn btn-outline-light" id="txt-mas" aria-label="Aumentar tamaño del texto">A+</button>
+          <button type="button" class="btn btn-outline-light" id="btn-contraste" aria-pressed="false">Alto contraste</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Menú principal -->
+    <nav class="navbar navbar-expand-lg bg-body border-bottom" aria-label="Menú principal">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center gap-2" href="../index.html">
+          <img src="../imagenes/favicon.svg" alt="" width="36" height="36">
+          <span>Ingeniería<br class="d-sm-none"> de Sistemas</span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir o cerrar el menú">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menu">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item"><a class="nav-link" href="../index.html">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link active" href="plan-de-estudios.html" aria-current="page">Plan de estudios</a></li>
+            <li class="nav-item"><a class="nav-link" href="admision.html">Admisión</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="contenido" tabindex="-1">
+
+    <div class="container py-3">
+      <!-- Ruta de navegación -->
+      <nav aria-label="Ruta de navegación">
+        <ol class="breadcrumb mb-0">
+          <li class="breadcrumb-item"><a href="../index.html">Inicio</a></li>
+          <li class="breadcrumb-item active" aria-current="page">Plan de estudios</li>
+        </ol>
+      </nav>
+    </div>
+
+    <section class="pb-3" aria-labelledby="titulo-principal">
+      <div class="container">
+        <h1 id="titulo-principal">Plan de estudios</h1>
+        <p class="lead">Diez ciclos organizados en cuatro cursos cada uno. Usa el buscador para encontrar un curso.</p>
+      </div>
+    </section>
+
+    <!-- Buscador de cursos -->
+    <section class="pb-3" aria-labelledby="titulo-buscar">
+      <div class="container">
+        <h2 id="titulo-buscar" class="h4">Buscar un curso</h2>
+        <div class="row">
+          <div class="col-md-8 col-lg-6">
+            <label for="buscar-curso" class="form-label">Nombre del curso</label>
+            <input type="search" id="buscar-curso" class="form-control form-control-lg" placeholder="Ejemplo: estadística" autocomplete="off" aria-describedby="buscar-ayuda">
+            <div id="buscar-ayuda" class="form-text">Escribe una parte del nombre. Los ciclos sin resultados se ocultan.</div>
+            <p id="buscar-estado" class="mt-2 mb-0 fw-semibold" role="status" aria-live="polite"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ciclos -->
+    <section class="pb-4" aria-labelledby="titulo-ciclos">
+      <div class="container">
+        <h2 id="titulo-ciclos" class="h4 mb-3">Cursos por ciclo</h2>
+        <div class="accordion" id="acordeon-ciclos">
+          <div class="accordion-item ciclo">
+            <h3 class="accordion-header">
+              <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#ciclo1" aria-expanded="true" aria-controls="ciclo1">
+                Ciclo I
+              </button>
+            </h3>
+            <div id="ciclo1" class="accordion-collapse collapse show">
+              <div class="accordion-body">
+                <ul class="mb-0 lista-cursos"><li class="curso">Introducción a la Ingeniería de Sistemas</li><li class="curso">Matemática Básica</li><li class="curso">Comunicación y Redacción</li><li class="curso">Fundamentos de Programación</li></ul>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item ciclo">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#ciclo2" aria-expanded="false" aria-controls="ciclo2">
+                Ciclo II
+              </button>
+            </h3>
+            <div id="ciclo2" class="accordion-collapse collapse">
+              <div class="accordion-body">
+                <ul class="mb-0 lista-cursos"><li class="curso">Programación Orientada a Objetos</li><li class="curso">Cálculo Diferencial</li><li class="curso">Física General</li><li class="curso">Lógica y Matemática Discreta</li></ul>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item ciclo">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#ciclo3" aria-expanded="false" aria-controls="ciclo3">
+                Ciclo III
+              </button>
+            </h3>
+            <div id="ciclo3" class="accordion-collapse collapse">
+              <div class="accordion-body">
+                <ul class="mb-0 lista-cursos"><li class="curso">Estructuras de Datos</li><li class="curso">Cálculo Integral</li><li class="curso">Estadística y Probabilidades</li><li class="curso">Arquitectura de Computadoras</li></ul>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item ciclo">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#ciclo4" aria-expanded="false" aria-controls="ciclo4">
+                Ciclo IV
+              </button>
+            </h3>
+            <div id="ciclo4" class="accordion-collapse collapse">
+              <div class="accordion-body">
+                <ul class="mb-0 lista-cursos"><li class="curso">Base de Datos I</li><li class="curso">Análisis y Diseño de Sistemas</li><li class="curso">Sistemas Operativos</li><li class="curso">Estadística Aplicada</li></ul>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item ciclo">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#ciclo5" aria-expanded="false" aria-controls="ciclo5">
+                Ciclo V
+              </button>
+            </h3>
+            <div id="ciclo5" class="accordion-collapse collapse">
+              <div class="accordion-body">
+                <ul class="mb-0 lista-cursos"><li class="curso">Base de Datos II</li><li class="curso">Ingeniería de Software</li><li class="curso">Redes de Computadoras I</li><li class="curso">Investigación Operativa</li></ul>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item ciclo">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#ciclo6" aria-expanded="false" aria-controls="ciclo6">
+                Ciclo VI
+              </button>
+            </h3>
+            <div id="ciclo6" class="accordion-collapse collapse">
+              <div class="accordion-body">
+                <ul class="mb-0 lista-cursos"><li class="curso">Desarrollo Web</li><li class="curso">Redes de Computadoras II</li><li class="curso">Gestión de Procesos de Negocio</li><li class="curso">Interacción Humano-Computador</li></ul>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item ciclo">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#ciclo7" aria-expanded="false" aria-controls="ciclo7">
+                Ciclo VII
+              </button>
+            </h3>
+            <div id="ciclo7" class="accordion-collapse collapse">
+              <div class="accordion-body">
+                <ul class="mb-0 lista-cursos"><li class="curso">Desarrollo de Aplicaciones Móviles</li><li class="curso">Seguridad Informática</li><li class="curso">Inteligencia de Negocios</li><li class="curso">Metodología de la Investigación</li></ul>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item ciclo">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#ciclo8" aria-expanded="false" aria-controls="ciclo8">
+                Ciclo VIII
+              </button>
+            </h3>
+            <div id="ciclo8" class="accordion-collapse collapse">
+              <div class="accordion-body">
+                <ul class="mb-0 lista-cursos"><li class="curso">Inteligencia Artificial</li><li class="curso">Gestión de Proyectos de TI</li><li class="curso">Computación en la Nube</li><li class="curso">Seminario de Tesis I</li></ul>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item ciclo">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#ciclo9" aria-expanded="false" aria-controls="ciclo9">
+                Ciclo IX
+              </button>
+            </h3>
+            <div id="ciclo9" class="accordion-collapse collapse">
+              <div class="accordion-body">
+                <ul class="mb-0 lista-cursos"><li class="curso">Auditoría de Sistemas</li><li class="curso">Arquitectura de Software</li><li class="curso">Prácticas Preprofesionales I</li><li class="curso">Seminario de Tesis II</li></ul>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item ciclo">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#ciclo10" aria-expanded="false" aria-controls="ciclo10">
+                Ciclo X
+              </button>
+            </h3>
+            <div id="ciclo10" class="accordion-collapse collapse">
+              <div class="accordion-body">
+                <ul class="mb-0 lista-cursos"><li class="curso">Prácticas Preprofesionales II</li><li class="curso">Taller de Proyectos de Software</li><li class="curso">Emprendimiento Tecnológico</li><li class="curso">Sustentación de Tesis</li></ul>
+              </div>
+            </div>
+          </div>
+        </div>
+        <p id="sin-resultados" class="alert alert-warning mt-3" role="status" hidden>No se encontraron cursos con ese nombre. Prueba con otra palabra.</p>
+      </div>
+    </section>
+
+    <!-- Perfil del egresado -->
+    <section class="py-4 fondo-suave" aria-labelledby="titulo-perfil">
+      <div class="container">
+        <h2 id="titulo-perfil" class="mb-3">Perfil del egresado</h2>
+        <div class="row g-3 row-cols-1 row-cols-md-3">
+          <div class="col"><article class="card h-100 tarjeta"><div class="card-body"><h3 class="h5">Analiza</h3><p class="card-text mb-0">Entiende los procesos de una organización para proponer soluciones tecnológicas.</p></div></article></div>
+          <div class="col"><article class="card h-100 tarjeta"><div class="card-body"><h3 class="h5">Desarrolla</h3><p class="card-text mb-0">Diseña, programa y prueba sistemas web, móviles y de datos.</p></div></article></div>
+          <div class="col"><article class="card h-100 tarjeta"><div class="card-body"><h3 class="h5">Lidera</h3><p class="card-text mb-0">Coordina equipos y proyectos de TI hasta ponerlos en marcha.</p></div></article></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Campo laboral -->
+    <section class="py-4" aria-labelledby="titulo-campo">
+      <div class="container">
+        <h2 id="titulo-campo" class="mb-3">Dónde podrás trabajar</h2>
+        <ul class="campo">
+          <li>Empresas de desarrollo de software</li>
+          <li>Bancos, retail y telecomunicaciones</li>
+          <li>Entidades públicas y gobiernos regionales</li>
+          <li>Consultoras, startups y emprendimiento propio</li>
+        </ul>
+        <a class="btn btn-acento btn-lg mt-2" href="admision.html">Pre-inscribirme</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Pie de página -->
+  <footer class="pie">
+    <div class="container py-4">
+      <div class="row g-4">
+        <div class="col-md-6">
+          <h2 class="h5">Ingeniería de Sistemas</h2>
+          <p class="mb-1">Carrera profesional de Ingeniería de Sistemas</p>
+          <p class="small mb-0">Sitio de ejemplo para un trabajo académico. Los datos de contacto son ficticios.</p>
+        </div>
+        <div class="col-md-6">
+          <h2 class="h5">Contacto</h2>
+          <address class="mb-0">
+            Correo: <a href="mailto:informes@ingenieria-sistemas.example">informes@ingenieria-sistemas.example</a><br>
+            Teléfono: <a href="tel:+510000000000">(000) 000-000</a><br>
+            Atención: lunes a viernes, 8:00 a 17:00
+          </address>
+        </div>
+      </div>
+      <hr>
+      <p class="small mb-0">&copy; 2026 Ingeniería de Sistemas (ejemplo). Proyecto del Examen Final de Diseño Web.</p>
+    </div>
+  </footer>
+
+  <!-- Botón subir -->
+  <button type="button" class="btn-subir" id="btn-subir" aria-label="Volver al inicio de la página" hidden>
+    <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 5l-7 8h4v6h6v-6h4z" fill="currentColor"/></svg>
+  </button>
+
+  <!-- Avisos -->
+  <div class="toast-container position-fixed bottom-0 start-0 p-3" id="zona-avisos"></div>
+
+  <script defer src="../vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script defer src="../js/app.js"></script>
+</body>
+</html>

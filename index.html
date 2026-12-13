@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Inicio | Ingeniería de Sistemas</title>
+  <meta name="description" content="Carrera de Ingeniería de Sistemas: plan de estudios, perfil del egresado e información de admisión.">
+  <link rel="icon" type="image/svg+xml" href="imagenes/favicon.svg">
+  <noscript><style>.navbar-collapse.collapse{display:block}.navbar-toggler,.btn-subir,.barra-acc{display:none}</style></noscript>
+  <link rel="stylesheet" href="vendor/bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <!-- Enlace de salto -->
+  <a class="salto" href="#contenido">Saltar al contenido principal</a>
+
+  <!-- Barra de progreso -->
+  <div class="progreso" aria-hidden="true"><div class="progreso-barra" id="progreso-barra"></div></div>
+
+  <header>
+    <!-- Barra de accesibilidad -->
+    <div class="barra-acc">
+      <div class="container d-flex flex-wrap align-items-center justify-content-end gap-2 py-1">
+        <span class="barra-acc-titulo" id="acc-titulo">Accesibilidad:</span>
+        <div class="btn-group btn-group-sm" role="group" aria-labelledby="acc-titulo">
+          <button type="button" class="btn btn-outline-light" id="txt-menos" aria-label="Disminuir tamaño del texto">A-</button>
+          <button type="button" class="btn btn-outline-light" id="txt-mas" aria-label="Aumentar tamaño del texto">A+</button>
+          <button type="button" class="btn btn-outline-light" id="btn-contraste" aria-pressed="false">Alto contraste</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Menú principal -->
+    <nav class="navbar navbar-expand-lg bg-body border-bottom" aria-label="Menú principal">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+          <img src="imagenes/favicon.svg" alt="" width="36" height="36">
+          <span>Ingeniería<br class="d-sm-none"> de Sistemas</span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir o cerrar el menú">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menu">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item"><a class="nav-link active" href="index.html" aria-current="page">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link" href="paginas/plan-de-estudios.html">Plan de estudios</a></li>
+            <li class="nav-item"><a class="nav-link" href="paginas/admision.html">Admisión</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="contenido" tabindex="-1">
+
+    <!-- Presentación -->
+    <section class="intro py-4 py-md-5" aria-labelledby="titulo-principal">
+      <div class="container">
+        <p class="etiqueta mb-2">Carrera profesional · Admisión 2027</p>
+        <h1 id="titulo-principal">Ingeniería de Sistemas</h1>
+        <p class="lead">Forma ingenieros capaces de diseñar, desarrollar y gestionar sistemas que ayudan a las organizaciones a funcionar mejor.</p>
+        <div class="d-grid gap-2 d-sm-flex">
+          <a class="btn btn-acento btn-lg" href="paginas/admision.html">Quiero postular</a>
+          <a class="btn btn-outline-primary btn-lg" href="paginas/plan-de-estudios.html">Ver plan de estudios</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Carrusel -->
+    <section aria-label="Imágenes destacadas del programa" class="mb-4">
+      <div class="container-lg px-0 px-lg-3">
+        <div id="carrusel" class="carousel slide" aria-roledescription="carrusel" aria-label="Vida en la carrera" data-bs-ride="false" data-bs-interval="false">
+          <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carrusel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Ir a la diapositiva 1"></button>
+            <button type="button" data-bs-target="#carrusel" data-bs-slide-to="1" aria-label="Ir a la diapositiva 2"></button>
+            <button type="button" data-bs-target="#carrusel" data-bs-slide-to="2" aria-label="Ir a la diapositiva 3"></button>
+          </div>
+          <div class="carousel-inner">
+            <div class="carousel-item active" role="group" aria-roledescription="diapositiva" aria-label="1 de 3">
+              <img src="imagenes/slide-codigo.svg" class="d-block w-100" width="1200" height="500" alt="Ilustración de una laptop con líneas de código de colores en la pantalla">
+              <div class="carousel-caption">
+                <h2 class="h4">Programación desde el primer ciclo</h2>
+                <p class="mb-0">Aprendes a crear software escribiendo código real.</p>
+              </div>
+            </div>
+            <div class="carousel-item" role="group" aria-roledescription="diapositiva" aria-label="2 de 3">
+              <img src="imagenes/slide-redes.svg" loading="lazy" class="d-block w-100" width="1200" height="500" alt="Ilustración de una red de puntos conectados entre sí">
+              <div class="carousel-caption">
+                <h2 class="h4">Redes e infraestructura</h2>
+                <p class="mb-0">Conoce cómo se conectan los sistemas que usamos todos los días.</p>
+              </div>
+            </div>
+            <div class="carousel-item" role="group" aria-roledescription="diapositiva" aria-label="3 de 3">
+              <img src="imagenes/slide-datos.svg" loading="lazy" class="d-block w-100" width="1200" height="500" alt="Ilustración de un servidor de datos y un gráfico de barras que crece">
+              <div class="carousel-caption">
+                <h2 class="h4">Datos y decisiones</h2>
+                <p class="mb-0">Usarás bases de datos y análisis para resolver problemas reales.</p>
+              </div>
+            </div>
+          </div>
+          <button class="carousel-control-prev" type="button" data-bs-target="#carrusel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Diapositiva anterior</span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#carrusel" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Diapositiva siguiente</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Datos clave -->
+    <section class="py-4" aria-labelledby="titulo-datos">
+      <div class="container">
+        <h2 id="titulo-datos" class="mb-3">El programa en cifras</h2>
+        <dl class="row row-cols-2 row-cols-md-4 g-3 datos">
+          <div class="col"><div class="dato"><dt>Duración</dt><dd>10 ciclos</dd></div></div>
+          <div class="col"><div class="dato"><dt>Modalidad</dt><dd>Presencial</dd></div></div>
+          <div class="col"><div class="dato"><dt>Grado</dt><dd>Bachiller e ingeniero</dd></div></div>
+          <div class="col"><div class="dato"><dt>Ingreso</dt><dd>Marzo 2027</dd></div></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- Por qué estudiar aquí -->
+    <section class="py-4 fondo-suave" aria-labelledby="titulo-porque">
+      <div class="container">
+        <h2 id="titulo-porque" class="mb-3">¿Por qué estudiar aquí?</h2>
+        <div class="row g-3 row-cols-1 row-cols-md-3">
+          <div class="col">
+            <article class="card h-100 tarjeta">
+              <div class="card-body">
+                <svg class="icono" width="40" height="40" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M9 11a3 3 0 100-6 3 3 0 000 6zm6 0a2.5 2.5 0 100-5 2.5 2.5 0 000 5zM9 13c-3 0-6 1.5-6 4v2h12v-2c0-2.5-3-4-6-4zm6.2.2c2.6.3 5.8 1.5 5.8 3.8v2h-4v-2c0-1.6-.7-2.8-1.8-3.8z"/></svg>
+                <h3 class="h5 mt-2">Aprendizaje con proyectos</h3>
+                <p class="card-text">Desde los primeros ciclos desarrollas programas y sistemas que resuelven problemas reales.</p>
+              </div>
+            </article>
+          </div>
+          <div class="col">
+            <article class="card h-100 tarjeta">
+              <div class="card-body">
+                <svg class="icono" width="40" height="40" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M4 4h7a3 3 0 013 3v13a2 2 0 00-2-2H4V4zm16 0h-7a3 3 0 00-3 3v13a2 2 0 012-2h8V4z"/></svg>
+                <h3 class="h5 mt-2">Docentes cercanos</h3>
+                <p class="card-text">Laboratorios con grupos pequeños y tutoría constante para que avances sin quedarte atrás.</p>
+              </div>
+            </article>
+          </div>
+          <div class="col">
+            <article class="card h-100 tarjeta">
+              <div class="card-body">
+                <svg class="icono" width="40" height="40" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 2a7 7 0 00-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 00-7-7zm0 9.5A2.5 2.5 0 1112 6.5a2.5 2.5 0 010 5z"/></svg>
+                <h3 class="h5 mt-2">Salida laboral amplia</h3>
+                <p class="card-text">Podrás trabajar en desarrollo de software, redes, datos, seguridad y consultoría de TI.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Llamado a la acción -->
+    <section class="py-5 text-center" aria-labelledby="titulo-cta">
+      <div class="container">
+        <h2 id="titulo-cta">¿Listo para empezar?</h2>
+        <p class="mb-3">Revisa los pasos y completa tu pre-inscripción en pocos minutos.</p>
+        <a class="btn btn-acento btn-lg" href="paginas/admision.html">Ir a admisión</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Pie de página -->
+  <footer class="pie">
+    <div class="container py-4">
+      <div class="row g-4">
+        <div class="col-md-6">
+          <h2 class="h5">Ingeniería de Sistemas</h2>
+          <p class="mb-1">Carrera profesional de Ingeniería de Sistemas</p>
+          <p class="small mb-0">Sitio de ejemplo para un trabajo académico. Los datos de contacto son ficticios.</p>
+        </div>
+        <div class="col-md-6">
+          <h2 class="h5">Contacto</h2>
+          <address class="mb-0">
+            Correo: <a href="mailto:informes@ingenieria-sistemas.example">informes@ingenieria-sistemas.example</a><br>
+            Teléfono: <a href="tel:+510000000000">(000) 000-000</a><br>
+            Atención: lunes a viernes, 8:00 a 17:00
+          </address>
+        </div>
+      </div>
+      <hr>
+      <p class="small mb-0">&copy; 2026 Ingeniería de Sistemas (ejemplo). Proyecto del Examen Final de Diseño Web.</p>
+    </div>
+  </footer>
+
+  <!-- Botón subir -->
+  <button type="button" class="btn-subir" id="btn-subir" aria-label="Volver al inicio de la página" hidden>
+    <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 5l-7 8h4v6h6v-6h4z" fill="currentColor"/></svg>
+  </button>
+
+  <!-- Avisos -->
+  <div class="toast-container position-fixed bottom-0 start-0 p-3" id="zona-avisos"></div>
+
+  <script defer src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script defer src="js/app.js"></script>
+</body>
+</html>

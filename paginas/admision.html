@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admisión | Ingeniería de Sistemas</title>
+  <meta name="description" content="Pasos de admisión y formulario de pre-inscripción de Ingeniería de Sistemas.">
+  <link rel="icon" type="image/svg+xml" href="../imagenes/favicon.svg">
+  <noscript><style>.navbar-collapse.collapse{display:block}.navbar-toggler,.btn-subir,.barra-acc{display:none}</style></noscript>
+  <link rel="stylesheet" href="../vendor/bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="../css/estilos.css">
+</head>
+<body>
+  <!-- Enlace de salto -->
+  <a class="salto" href="#contenido">Saltar al contenido principal</a>
+
+  <!-- Barra de progreso -->
+  <div class="progreso" aria-hidden="true"><div class="progreso-barra" id="progreso-barra"></div></div>
+
+  <header>
+    <!-- Barra de accesibilidad -->
+    <div class="barra-acc">
+      <div class="container d-flex flex-wrap align-items-center justify-content-end gap-2 py-1">
+        <span class="barra-acc-titulo" id="acc-titulo">Accesibilidad:</span>
+        <div class="btn-group btn-group-sm" role="group" aria-labelledby="acc-titulo">
+          <button type="button" class="btn btn-outline-light" id="txt-menos" aria-label="Disminuir tamaño del texto">A-</button>
+          <button type="button" class="btn btn-outline-light" id="txt-mas" aria-label="Aumentar tamaño del texto">A+</button>
+          <button type="button" class="btn btn-outline-light" id="btn-contraste" aria-pressed="false">Alto contraste</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Menú principal -->
+    <nav class="navbar navbar-expand-lg bg-body border-bottom" aria-label="Menú principal">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center gap-2" href="../index.html">
+          <img src="../imagenes/favicon.svg" alt="" width="36" height="36">
+          <span>Ingeniería<br class="d-sm-none"> de Sistemas</span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir o cerrar el menú">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menu">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item"><a class="nav-link" href="../index.html">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link" href="plan-de-estudios.html">Plan de estudios</a></li>
+            <li class="nav-item"><a class="nav-link active" href="admision.html" aria-current="page">Admisión</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="contenido" tabindex="-1">
+
+    <div class="container py-3">
+      <!-- Ruta de navegación -->
+      <nav aria-label="Ruta de navegación">
+        <ol class="breadcrumb mb-0">
+          <li class="breadcrumb-item"><a href="../index.html">Inicio</a></li>
+          <li class="breadcrumb-item active" aria-current="page">Admisión</li>
+        </ol>
+      </nav>
+    </div>
+
+    <section class="pb-3" aria-labelledby="titulo-principal">
+      <div class="container">
+        <h1 id="titulo-principal">Admisión</h1>
+        <p class="lead">Sigue estos pasos y completa tu pre-inscripción en línea.</p>
+      </div>
+    </section>
+
+    <!-- Pasos -->
+    <section class="pb-4" aria-labelledby="titulo-pasos">
+      <div class="container">
+        <h2 id="titulo-pasos" class="h4 mb-3">Pasos para postular</h2>
+        <ol class="pasos">
+          <li><strong>Pre-inscripción.</strong> Llena el formulario de esta página.</li>
+          <li><strong>Confirmación.</strong> Recibirás un correo con tus indicaciones.</li>
+          <li><strong>Evaluación.</strong> Rendirás la prueba de admisión en la fecha asignada.</li>
+          <li><strong>Matrícula.</strong> Si ingresas, presentas tus documentos y completas tu matrícula.</li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Formulario -->
+    <section class="py-4 fondo-suave" aria-labelledby="titulo-form">
+      <div class="container">
+        <h2 id="titulo-form" class="mb-1">Formulario de pre-inscripción</h2>
+        <p class="mb-3">Los campos con <span aria-hidden="true">*</span><span class="visually-hidden">asterisco</span> son obligatorios.</p>
+
+        <div id="resumen-errores" class="alert alert-danger" role="alert" tabindex="-1" hidden>
+          <h3 class="h6" id="resumen-titulo"></h3>
+          <ul class="mb-0" id="resumen-lista"></ul>
+        </div>
+
+        <div id="exito" class="alert alert-success" role="status" tabindex="-1" hidden></div>
+
+        <form id="form-admision" class="needs-validation formulario" novalidate>
+          <div class="row g-3">
+            <div class="col-md-6">
+              <label for="nombres" class="form-label">Nombres *</label>
+              <input type="text" class="form-control" id="nombres" name="nombres" required minlength="2" maxlength="60" autocomplete="given-name" aria-describedby="nombres-error">
+              <div class="invalid-feedback" id="nombres-error"></div>
+            </div>
+            <div class="col-md-6">
+              <label for="apellidos" class="form-label">Apellidos *</label>
+              <input type="text" class="form-control" id="apellidos" name="apellidos" required minlength="2" maxlength="60" autocomplete="family-name" aria-describedby="apellidos-error">
+              <div class="invalid-feedback" id="apellidos-error"></div>
+            </div>
+            <div class="col-md-6">
+              <label for="dni" class="form-label">DNI *</label>
+              <input type="text" class="form-control" id="dni" name="dni" required inputmode="numeric" pattern="[0-9]{8}" maxlength="8" autocomplete="off" aria-describedby="dni-ayuda dni-error">
+              <div class="form-text" id="dni-ayuda">8 números, sin espacios.</div>
+              <div class="invalid-feedback" id="dni-error"></div>
+            </div>
+            <div class="col-md-6">
+              <label for="telefono" class="form-label">Celular *</label>
+              <input type="tel" class="form-control" id="telefono" name="telefono" required inputmode="numeric" pattern="9[0-9]{8}" maxlength="9" autocomplete="tel" aria-describedby="telefono-ayuda telefono-error">
+              <div class="form-text" id="telefono-ayuda">9 números, empieza con 9.</div>
+              <div class="invalid-feedback" id="telefono-error"></div>
+            </div>
+            <div class="col-12">
+              <label for="correo" class="form-label">Correo electrónico *</label>
+              <input type="email" class="form-control" id="correo" name="correo" required autocomplete="email" aria-describedby="correo-error">
+              <div class="invalid-feedback" id="correo-error"></div>
+            </div>
+            <div class="col-md-6">
+              <label for="modalidad" class="form-label">Modalidad de ingreso *</label>
+              <select class="form-select" id="modalidad" name="modalidad" required aria-describedby="modalidad-error">
+                <option value="">Selecciona una opción</option>
+                <option>Examen general</option>
+                <option>Primeros puestos del colegio</option>
+                <option>Traslado externo</option>
+                <option>Segunda carrera</option>
+              </select>
+              <div class="invalid-feedback" id="modalidad-error"></div>
+            </div>
+            <div class="col-12">
+              <label for="consulta" class="form-label">Consulta (opcional)</label>
+              <textarea class="form-control" id="consulta" name="consulta" rows="3" maxlength="300" aria-describedby="consulta-ayuda"></textarea>
+              <div class="form-text" id="consulta-ayuda"><span id="consulta-cuenta">0</span> de 300 caracteres.</div>
+            </div>
+            <div class="col-12">
+              <div class="form-check">
+                <input class="form-check-input" type="checkbox" id="acepto" name="acepto" data-nombre="Autorización de datos" required aria-describedby="acepto-error">
+                <label class="form-check-label" for="acepto">Acepto que la escuela use mis datos para contactarme. *</label>
+                <div class="invalid-feedback" id="acepto-error"></div>
+              </div>
+            </div>
+            <div class="col-12 d-grid gap-2 d-sm-flex">
+              <button type="submit" class="btn btn-primary btn-lg">Enviar pre-inscripción</button>
+              <button type="reset" class="btn btn-outline-secondary btn-lg" id="btn-limpiar">Limpiar formulario</button>
+            </div>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- Preguntas frecuentes -->
+    <section class="py-4" aria-labelledby="titulo-faq">
+      <div class="container">
+        <h2 id="titulo-faq" class="mb-3">Preguntas frecuentes</h2>
+        <div class="accordion" id="acordeon-faq">
+          <div class="accordion-item">
+            <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq1" aria-expanded="false" aria-controls="faq1">¿Cuándo empiezan las clases?</button></h3>
+            <div id="faq1" class="accordion-collapse collapse" data-bs-parent="#acordeon-faq"><div class="accordion-body">Las clases del primer ciclo comienzan en marzo de 2027.</div></div>
+          </div>
+          <div class="accordion-item">
+            <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2" aria-expanded="false" aria-controls="faq2">¿Qué documentos necesito?</button></h3>
+            <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#acordeon-faq"><div class="accordion-body">DNI, certificado de estudios secundarios y una foto tamaño carné. Se presentan al matricularte.</div></div>
+          </div>
+          <div class="accordion-item">
+            <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3" aria-expanded="false" aria-controls="faq3">¿Hay becas o descuentos?</button></h3>
+            <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#acordeon-faq"><div class="accordion-body">Sí, existen becas por rendimiento y por situación económica. Escríbenos para conocer los requisitos.</div></div>
+          </div>
+          <div class="accordion-item">
+            <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4" aria-expanded="false" aria-controls="faq4">¿Puedo postular si ya estudié otra carrera?</button></h3>
+            <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#acordeon-faq"><div class="accordion-body">Sí, mediante la modalidad de segunda carrera o traslado externo.</div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Pie de página -->
+  <footer class="pie">
+    <div class="container py-4">
+      <div class="row g-4">
+        <div class="col-md-6">
+          <h2 class="h5">Ingeniería de Sistemas</h2>
+          <p class="mb-1">Carrera profesional de Ingeniería de Sistemas</p>
+          <p class="small mb-0">Sitio de ejemplo para un trabajo académico. Los datos de contacto son ficticios.</p>
+        </div>
+        <div class="col-md-6">
+          <h2 class="h5">Contacto</h2>
+          <address class="mb-0">
+            Correo: <a href="mailto:informes@ingenieria-sistemas.example">informes@ingenieria-sistemas.example</a><br>
+            Teléfono: <a href="tel:+510000000000">(000) 000-000</a><br>
+            Atención: lunes a viernes, 8:00 a 17:00
+          </address>
+        </div>
+      </div>
+      <hr>
+      <p class="small mb-0">&copy; 2026 Ingeniería de Sistemas (ejemplo). Proyecto del Examen Final de Diseño Web.</p>
+    </div>
+  </footer>
+
+  <!-- Botón subir -->
+  <button type="button" class="btn-subir" id="btn-subir" aria-label="Volver al inicio de la página" hidden>
+    <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 5l-7 8h4v6h6v-6h4z" fill="currentColor"/></svg>
+  </button>
+
+  <!-- Avisos -->
+  <div class="toast-container position-fixed bottom-0 start-0 p-3" id="zona-avisos"></div>
+
+  <script defer src="../vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script defer src="../js/app.js"></script>
+</body>
+</html>
