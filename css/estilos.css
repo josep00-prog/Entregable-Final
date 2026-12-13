@@ -65,9 +65,10 @@ main:focus { outline: none; }
 .etiqueta { font-weight: 700; color: var(--color-primario); text-transform: uppercase; font-size: .85rem; letter-spacing: .04em; }
 
 /* Carrusel */
+.carousel-item img { height: auto; }
 .carousel-caption {
   position: static; background: var(--color-primario-oscuro); color: #fff;
-  padding: .75rem 1rem; text-align: left;
+  padding: .75rem 1rem 2.75rem; text-align: left;
 }
 .carousel-caption, .carousel-caption h2, .carousel-caption p { color: #fff !important; }
 .carousel-control-prev, .carousel-control-next { width: 15%; }
@@ -141,7 +142,7 @@ html[data-bs-theme="dark"] .pie { background: #000; border-top: 2px solid #fff; 
   .formulario { padding: 1.75rem; }
   .carousel-caption {
     position: absolute; left: 8%; right: 8%; bottom: 3rem;
-    border-radius: .5rem; background: rgba(8, 40, 56, .9); max-width: 32rem;
+    border-radius: .5rem; background: rgba(8, 40, 56, .9); max-width: 32rem; padding-bottom: .75rem;
   }
 }
 
